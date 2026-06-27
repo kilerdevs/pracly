@@ -1,0 +1,5 @@
+<?php
+define('MAIL_FROM', 'noreply@yourdomain.com');
+define('MAIL_HOST', 'your.smtp.host');
+define('MAIL_USER', 'noreply@yourdomain.com');
+define('MAIL_PASS', 'your_smtp_password');

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Nie znaleziono strony | pracly.pl</title>
+    <link rel="stylesheet" href="https://pracly.pl/css/error.css">
+    <link rel="icon" type="image/png" href="img/icons/pracly_p_transaprent.png">
+<!--[if IE]><link rel="SHORTCUT ICON" href="img/icons/pracly_p_transaprent.ico"/><![endif]-->
+</head>
+<body>
+    <div class="error-container">
+        <img src="https://pracly.pl/img/icons/pracly_t.png" alt="pracly.pl" class="logo">
+        <h1 class="error-code">404</h1>
+        <h2 class="error-title">Nie znaleziono strony</h2>
+        <p class="error-message">Przepraszamy, ale strona której szukasz nie istnieje lub została przeniesiona.</p>
+        <a href="/" class="back-button">Wróć do strony głównej</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Credentials & sensitive data
+config/database.php
+config/mail.php
+*.sql
+
+# Dependencies
+vendor/
+
+# Debug/test files
+test.php
+e/test.py
+e/slowka.txt
+
+# Composer lock (optional: remove this line if you want reproducible installs)
+# composer.lock

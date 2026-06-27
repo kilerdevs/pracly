@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>401 - Brak autoryzacji | pracly.pl</title>
+    <link rel="stylesheet" href="https://pracly.pl/css/error.css">
+    <link rel="icon" type="image/png" href="img/icons/pracly_p_transaprent.png">
+<!--[if IE]><link rel="SHORTCUT ICON" href="img/icons/pracly_p_transaprent.ico"/><![endif]-->
+</head>
+<body>
+    <div class="error-container">
+        <img src="https://pracly.pl/img/icons/pracly_t.png" alt="pracly.pl" class="logo">
+        <h1 class="error-code">401</h1>
+        <h2 class="error-title">Brak autoryzacji</h2>
+        <p class="error-message">Nie masz uprawnień do wyświetlenia tej strony. Zaloguj się lub sprawdź swoje uprawnienia.</p>
+        <a href="/login" class="back-button">Zaloguj się</a>
+    </div>
+</body>
+</html>
