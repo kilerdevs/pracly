@@ -1,6 +1,6 @@
 # Pracly
 
-> A full-stack job marketplace platform built with PHP and MySQL, live at **pracly.pl**.
+> A full-stack job marketplace platform built with PHP and MySQL, created for the [Zwolnieni z Teorii](https://zwolnienizteorii.pl) olympiad.
 
 Pracly connects job seekers with employers through a secure, role-based web application. Users can browse, post, and apply to job listings — all within a polished, mobile-responsive interface.
 
